@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { initializeApp } from 'firebase/app';
 import { 
   getAuth, 
@@ -2110,6 +2111,7 @@ export default function App() {
           </main>
         </div>
       </div>
+      <Analytics />
     </div>
   );
 }
